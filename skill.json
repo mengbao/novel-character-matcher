@@ -1,0 +1,42 @@
+{
+  "name": "novel-character-matcher",
+  "version": "2.0.0",
+  "description": "通过与用户对话匹配武侠小说角色，并以该角色的大事件让用户做命运抉择，最终改写遗憾角色的结局",
+  "author": "user",
+  "tags": ["娱乐", "武侠", "角色匹配", "命运改写", "互动", "金庸", "古龙"],
+  "trigger": {
+    "keywords": [
+      "小说角色", "武侠角色", "命运改写", "角色匹配",
+      "金庸角色", "古龙角色", "武侠测试", "我是谁",
+      "改写结局", "意难平"
+    ],
+    "examples": [
+      "帮我测测我是金庸小说里的谁",
+      "我想改写武侠角色的命运",
+      "分析一下我是古龙小说中的哪个角色",
+      "让我给遗憾的角色一个圆满结局"
+    ]
+  },
+  "config": {
+    "type": "ai-interactive",
+    "phases": ["角色匹配", "命运抉择", "结局改写"],
+    "matchQuestions": "6-8",
+    "destinyEvents": "3-5",
+    "requiresWebSearch": true,
+    "worldviewBoundary": true,
+    "boundaryRules": [
+      "不得引入跨世界观元素",
+      "不得突破武力天花板",
+      "不得改变历史大背景",
+      "不得复活已死角色（除非用户在命运抉择中提前改变）",
+      "不得改变角色核心性格",
+      "不得创造原著中不存在的重要设定",
+      "不得改变角色间的核心关系"
+    ],
+    "authors": ["金庸", "古龙"],
+    "characterScope": "主角+配角",
+    "outputFormat": "沉浸式叙事",
+    "interactionMode": "step_by_step"
+  },
+  "entry": "SKILL.md"
+}
